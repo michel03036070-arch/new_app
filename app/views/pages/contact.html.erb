@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+
+<nav>
+<%= link_to "Home", home_path %> |
+<%= link_to "Product", product_path %> |
+<%= link_to "About", about_path %> |
+<%= link_to "Contact", contact_path %>
+</nav>
+
+}
+
+.contact-box{
+width:400px;
+margin:100px auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+animation:zoom 1s;
+}
+
+.contact-box h2{
+text-align:center;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#3f51b5;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#00bcd4;
+}
+
+@keyframes zoom{
+from{transform:scale(0.7);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contact-box">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
+

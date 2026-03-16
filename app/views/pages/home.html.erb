@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+
+<nav>
+<%= link_to "Home", home_path %> |
+<%= link_to "Product", product_path %> |
+<%= link_to "About", about_path %> |
+<%= link_to "Contact", contact_path %> |
+</nav>
+
+}
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:#00bcd4;
+}
+
+.hero{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#00bcd4,#3f51b5);
+color:white;
+animation: fadeIn 2s;
+}
+
+.hero h1{
+font-size:50px;
+margin:0;
+}
+
+.hero p{
+font-size:20px;
+}
+
+.btn{
+background:white;
+color:#333;
+padding:12px 25px;
+margin-top:20px;
+text-decoration:none;
+border-radius:5px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#222;
+color:white;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(-20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="/">Home</a>
+<a href="/product">Products</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Welcome to My Rails Website</h1>
+<p>Learning Ruby on Rails Step by Step 🚀</p>
+<a class="btn" href="/product">View Products</a>
+</div>
+
+</body>
+</html>
+
+

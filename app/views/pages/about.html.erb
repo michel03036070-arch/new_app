@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#fafafa;
+<nav>
+<%= link_to "Home", home_path %> |
+<%= link_to "Product", product_path %> |
+<%= link_to "About", about_path %> |
+<%= link_to "Contact", contact_path %>
+</nav>
+
+}
+
+.about{
+padding:80px;
+text-align:center;
+animation:slide 1.5s;
+}
+
+.about h1{
+font-size:40px;
+}
+
+.about p{
+width:60%;
+margin:auto;
+font-size:18px;
+line-height:1.7;
+}
+
+@keyframes slide{
+from{opacity:0;transform:translateX(-100px);}
+to{opacity:1;transform:translateX(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="about">
+
+<h1>About Us</h1>
+
+<p>
+This website is built using Ruby on Rails.  
+It is a learning project to understand MVC architecture,
+routes, controllers and views in Rails.
+</p>
+
+</div>
+
+</body>
+</html>
+
